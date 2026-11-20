@@ -13,7 +13,8 @@ public class HudMixin {
 
     @Redirect(
         method = "render",
-        at = @At(value = "INVOKE", target = "Lnet/minecraft/client/player/LocalPlayer;getSleepTimer()I")
+        at = @At(value = "INVOKE", target = "Lnet/minecraft/client/player/LocalPlayer;getSleepTimer()I"),
+        require = 0
     )
     private int truesleep$suppressSleepOverlay(LocalPlayer player) {
         return 0; // Return 0 to prevent overlay from rendering
