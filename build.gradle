@@ -32,10 +32,8 @@ dependencies {
     implementation "net.dasik.social:dasik-library:${project.dasik_library_version}"
 
     compileOnly "dev.isxander:yet-another-config-lib:3.9.5+26.2-fabric"
-    runtimeOnly "dev.isxander:yet-another-config-lib:3.9.5+26.2-fabric"
 
     compileOnly "com.terraformersmc:modmenu:18.0.0-beta.1"
-    runtimeOnly "com.terraformersmc:modmenu:18.0.0-beta.1"
 
     testImplementation "org.junit.jupiter:junit-jupiter-api:5.10.2"
     testRuntimeOnly "org.junit.jupiter:junit-jupiter-engine:5.10.2"
