@@ -121,7 +121,7 @@ The output jar will be in `build/libs/`.
 
 ## 📜 License
 
-This project is licensed under the **GNU General Public License v3.0**.
+This project is licensed under the **[Dasik Source-on-Request License (DSRL v1.0)](https://rifaditya.github.io/DSRL/license.html)**.
 See [LICENSE](LICENSE) for details.
 
 ---

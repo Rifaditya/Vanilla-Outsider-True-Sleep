@@ -6,7 +6,7 @@
 <p align="center">
     <a href="https://modrinth.com/mod/fabric-api"><img src="https://img.shields.io/badge/Requires-Fabric_API-blue?style=for-the-badge&logo=fabric" alt="Requires Fabric API"></a>
     <img src="https://img.shields.io/badge/Language-Java-orange?style=for-the-badge&logo=java" alt="Java">
-    <img src="https://img.shields.io/badge/License-GPLv3-green?style=for-the-badge" alt="License">
+    <a href="https://rifaditya.github.io/DSRL/license.html"><img src="https://img.shields.io/badge/License-DSRL%20v1.0-blue?style=for-the-badge" alt="License DSRL v1.0"></a>
 </p>
 
 # ?? True Sleep: The "Agency" Update (v1.3.13)
@@ -27,7 +27,7 @@ The world doesn't pause. Furnaces continue to smelt, crops continue to grow, and
 
 > [!NOTE]
 > **Quantum Stride Technology**: We use a variable tick stride to ensure high performance.
-> Default Engine Speed: **50 TPS** (2.5x standard speed) — controls how fast everything actually moves: mobs, redstone, furnaces, the sky, all of it.
+> Default Engine Speed: **50 TPS** (2.5x standard speed) ï¿½ controls how fast everything actually moves: mobs, redstone, furnaces, the sky, all of it.
 > Virtual Speed: **1000 TPS** (50x speed) is achieved by simulating multiple ticks per server tick.
 > 
 > [!IMPORTANT]
@@ -44,7 +44,7 @@ Feature Showcase: https://www.youtube.com/watch?v=FcNaMSN2WG8
 
 Fine-tune your sleep schedule with precision:
 
-* **Sleep Threshold**: Configure exactly when you can get into bed (dusk, midnight, etc.). Corrected to 0–23999 range.
+* **Sleep Threshold**: Configure exactly when you can get into bed (dusk, midnight, etc.). Corrected to 0ï¿½23999 range.
 * **Wake Time**: Decide when the warp ends (dawn, noon, etc.). Now includes a full tick-to-time reference guide.
 * **Hybrid Config**: Use `/gamerule` for per-world settings, or `config/truesleep.json` for global defaults.
 
@@ -76,7 +76,7 @@ Normally, cats only give gifts if you sleep for 5+ seconds. True Sleep is so fas
 
 * **Empty Dimensions**: The mod intelligently ignores empty dimensions to prevent logic bugs.
 * **Drown Immunity**: Entities in water are granted biological stasis (water breathing) during the warp to prevent drowning.
-* **Mob Unfreeze (Dynamic Category)**: A dedicated "True Sleep Mobs" GameRule category is generated, containing toggles for *every* individual entity type in the game. Build 7 introduces performance-optimized stasis—mobs are frozen by default to save TPS. However, if you have a **redstone contraption or farm** that relies on a specific mob to work (e.g., an iron farm using zombies/villagers), you can selectively "unfreeze" them to keep your systems running at 1000 Virtual TPS.
+* **Mob Unfreeze (Dynamic Category)**: A dedicated "True Sleep Mobs" GameRule category is generated, containing toggles for *every* individual entity type in the game. Build 7 introduces performance-optimized stasisï¿½mobs are frozen by default to save TPS. However, if you have a **redstone contraption or farm** that relies on a specific mob to work (e.g., an iron farm using zombies/villagers), you can selectively "unfreeze" them to keep your systems running at 1000 Virtual TPS.
   Feature Showcase: <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/FcNaMSN2WG8" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
   ![Mob Unfreeze Category](https://raw.githubusercontent.com/Rifaditya/Vanilla-Outsider-True-Sleep/master/Images/2026-02-22_11.17.09.png)
 * **Golden Dandelion**: Compatible with age-locked mobs.
@@ -94,15 +94,15 @@ The mod works out of the box with zero setup.
 
 * **Global Template**: `config/truesleep.json` (Sets defaults for new worlds)
 * **In-Game**: Use `/gamerule truesleep:` for core settings and the **True Sleep Mobs** category for entity control.
-  * `truesleep:engine_tps` — **Performance Limit**: How hard the server works during sleep (Default: 50)
-  * `truesleep:virtual_tps` — **Time Speed**: How fast the night flies by (Default: 1000)
-  * `truesleep:sleep_threshold` — **Sleep Threshold**: When players can start sleeping (Default: 12542)
-  * `truesleep:wake_time` — **Wake Time**: What time players wake up (Default: 0 / Sunrise)
-  * `truesleep:accelerate_machines` — **Accelerate Machines**: Speeds up furnaces/brewers during sleep (Default: ON)
-  * `truesleep:accelerate_hoppers` — **Accelerate Hoppers**: Speeds up hoppers coupled to machines (Default: ON)
-  * `truesleep:freeze_mobs` — **Freeze Mobs**: Pauses all mobs during sleep (Default: ON)
-  * `truesleep:freeze_workers` — **Freeze Villagers**: Also pauses villagers and iron golems (Default: OFF)
-  * `truesleep:drown_immunity` — **Drown Immunity**: Prevents drowning during sleep (Default: ON)
+  * `truesleep:engine_tps` ï¿½ **Performance Limit**: How hard the server works during sleep (Default: 50)
+  * `truesleep:virtual_tps` ï¿½ **Time Speed**: How fast the night flies by (Default: 1000)
+  * `truesleep:sleep_threshold` ï¿½ **Sleep Threshold**: When players can start sleeping (Default: 12542)
+  * `truesleep:wake_time` ï¿½ **Wake Time**: What time players wake up (Default: 0 / Sunrise)
+  * `truesleep:accelerate_machines` ï¿½ **Accelerate Machines**: Speeds up furnaces/brewers during sleep (Default: ON)
+  * `truesleep:accelerate_hoppers` ï¿½ **Accelerate Hoppers**: Speeds up hoppers coupled to machines (Default: ON)
+  * `truesleep:freeze_mobs` ï¿½ **Freeze Mobs**: Pauses all mobs during sleep (Default: ON)
+  * `truesleep:freeze_workers` ï¿½ **Freeze Villagers**: Also pauses villagers and iron golems (Default: OFF)
+  * `truesleep:drown_immunity` ï¿½ **Drown Immunity**: Prevents drowning during sleep (Default: ON)
 * **ModMenu / Cloth Config**: All settings above are also available through the optional ModMenu config GUI (requires [Cloth Config](https://modrinth.com/mod/cloth-config) and [ModMenu](https://modrinth.com/mod/modmenu)).
 
 ![True Sleep Settings](https://raw.githubusercontent.com/Rifaditya/Vanilla-Outsider-True-Sleep/master/Images/2026-02-22_11.22.33.png)
@@ -160,7 +160,7 @@ If you enjoy **True Sleep** and the **Vanilla Outsider** philosophy, consider fu
 | :--- | :--- |
 | **Creator** | DasikIgaijin |
 | **Collection** | Vanilla Outsider |
-| **License** | GNU GPLv3 |
+| **License** | [DSRL v1.0](https://rifaditya.github.io/DSRL/license.html) |
 
 ---
 
