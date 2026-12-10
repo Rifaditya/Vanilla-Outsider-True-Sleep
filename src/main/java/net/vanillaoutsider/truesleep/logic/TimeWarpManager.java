@@ -1,4 +1,3 @@
-// Copyright (C) 2026 Dasik (Rifaditya) | GNU GPLv3
 package net.vanillaoutsider.truesleep.logic;
 
 // Verified against: ServerLevel.java (1.21.1)

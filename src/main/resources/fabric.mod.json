@@ -12,7 +12,7 @@
     "sources": "https://github.com/Rifaditya/Vanilla-Outsider-True-Sleep",
     "issues": "https://github.com/Rifaditya/Vanilla-Outsider-True-Sleep/issues"
   },
-  "license": "GPL-3.0-or-later",
+  "license": "DSRL-1.0",
   "icon": "assets/vanilla-outsider-true-sleep/icon.png",
   "environment": "*",
   "entrypoints": {
