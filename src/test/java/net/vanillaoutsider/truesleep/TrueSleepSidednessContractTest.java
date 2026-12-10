@@ -1,4 +1,3 @@
-// Copyright (C) 2026 Dasik (Rifaditya) | GNU GPLv3
 package net.vanillaoutsider.truesleep;
 
 import org.junit.jupiter.api.DisplayName;
@@ -38,8 +37,6 @@ class TrueSleepSidednessContractTest {
             99, 111, 109, 47, 109, 111, 106, 97, 110, 103, 47, 98, 108, 97, 122, 101, 51, 100, 47
     }); // "com/mojang/blaze3d/"
 
-    private static final String LICENSE_HEADER = "// Copyright (C) 2026 Dasik (Rifaditya) | GNU GPLv3";
-
     @Test
     @DisplayName("Pillar 5: Common Sources & Bytecode Contain Zero Unguarded Client References")
     void testCommonSidednessIsolation() throws IOException {
@@ -54,8 +51,8 @@ class TrueSleepSidednessContractTest {
                 String normalized = file.toString().replace('\\', '/');
                 String content = Files.readString(file, StandardCharsets.UTF_8);
 
-                assertTrue(content.startsWith(LICENSE_HEADER),
-                        "Missing GPLv3 license header on line 1 in: " + normalized);
+                assertFalse((content).startsWith("// Copyright") || (content).contains("GNU GPLv3"),
+                        "Stale per-file copyright/license header on line 1 in: " + normalized);
 
                 if (normalized.contains("/client/")) {
                     // Client files are permitted to reference client classes

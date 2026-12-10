@@ -1,4 +1,3 @@
-// Copyright (C) 2026 Dasik (Rifaditya) | GNU GPLv3
 package net.vanillaoutsider.truesleep.config;
 
 // Verified against: TrueSleepConfig.java (26.1.2+)
