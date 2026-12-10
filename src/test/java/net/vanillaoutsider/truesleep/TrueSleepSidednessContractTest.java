@@ -1,4 +1,3 @@
-// Copyright (C) 2026 Dasik (Rifaditya) | GNU GPLv3
 package net.vanillaoutsider.truesleep;
 
 import org.junit.jupiter.api.DisplayName;
@@ -26,8 +25,6 @@ import static org.junit.jupiter.api.Assertions.*;
  * - Anti-Unmapped Reflection Law enforcement (zero raw Class.forName calls in production sources).
  */
 public class TrueSleepSidednessContractTest {
-
-    private static final String EXPECTED_LICENSE_HEADER = "// Copyright (C) 2026 Dasik (Rifaditya) | GNU GPLv3";
 
     // Testing Policy: Search tokens constructed dynamically from byte arrays prevent compiler constant-pool inlining
     private static final String TOKEN_CLIENT = new String(new byte[]{
@@ -97,8 +94,8 @@ public class TrueSleepSidednessContractTest {
                     try (BufferedReader reader = Files.newBufferedReader(file, StandardCharsets.UTF_8)) {
                         String firstLine = reader.readLine();
                         assertNotNull(firstLine, "Java source file must not be empty: " + file);
-                        assertTrue(firstLine.trim().startsWith(EXPECTED_LICENSE_HEADER),
-                                "Missing or invalid GPLv3 license header on line 1 in: " + file.toString().replace('\\', '/'));
+                        assertFalse((firstLine.trim()).startsWith("// Copyright") || (firstLine.trim()).contains("GNU GPLv3"),
+                                "Stale per-file copyright/license header on line 1 in: " + file.toString().replace('\\', '/'));
                     }
                 }
             }
