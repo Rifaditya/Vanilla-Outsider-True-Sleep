@@ -8,7 +8,7 @@
   <a href="https://modrinth.com/mod/fabric-api"><img src="https://img.shields.io/badge/Requires-Fabric_API-blue?style=for-the-badge&logo=fabric" alt="Requires Fabric API"></a>
   <a href="https://modrinth.com/mod/dasik-library"><img src="https://img.shields.io/badge/Requires-Dasik_Library-purple?style=for-the-badge&logo=curseforge" alt="Requires Dasik Library"></a>
   <img src="https://img.shields.io/badge/Language-Java_25-orange?style=for-the-badge&logo=openjdk" alt="Language: Java 25">
-  <img src="https://img.shields.io/badge/License-GPLv3-green?style=for-the-badge" alt="License: GPLv3">
+  <a href="https://rifaditya.github.io/DSRL/license.html"><img src="https://img.shields.io/badge/License-DSRL_v1.0-green?style=for-the-badge" alt="License DSRL v1.0"></a>
   <img src="https://img.shields.io/badge/Minecraft-26.2+-brightgreen?style=for-the-badge&logo=minecraft" alt="Minecraft 26.2+">
 </p>
 
@@ -204,7 +204,7 @@ If you enjoy True Sleep and want to support ongoing multi-version maintenance an
 | :--- | :--- |
 | **Creator & Lead Architect** | **Dasik (Rifaditya)** |
 | **Collection Hierarchy** | **Vanilla Outsider Collection** |
-| **Software License** | **GNU General Public License v3.0 (GPLv3)** |
+| **Software License** | [**DSRL v1.0**](https://rifaditya.github.io/DSRL/license.html) |
 | **Official GitHub Wiki** | **[Browse Encyclopedic Wiki](https://github.com/Rifaditya/Vanilla-Outsider-True-Sleep/wiki)** |
 | **Source Code Repository** | **[GitHub Repository](https://github.com/Rifaditya/Vanilla-Outsider-True-Sleep)** |
 
@@ -212,7 +212,7 @@ If you enjoy True Sleep and want to support ongoing multi-version maintenance an
 > **📦 Modpack Permissions & Distribution:**<br>
 > You are free to include True Sleep in any modpack on any platform. However, the mod file must be downloaded from official release pages on **Modrinth** or **CurseForge**. Re-uploading mod JARs to third-party mirror sites is strictly prohibited.<br><br>
 > **License & Forks:**<br>
-> Since the source code is licensed under **GNU GPLv3**, you are fully permitted to inspect, fork, compile, and distribute modified versions under the terms of GPLv3.
+> This project is licensed under [**DSRL v1.0**](https://rifaditya.github.io/DSRL/license.html). You are welcome to inspect source on request, fork, and create genuine, substantial functional modifications or community ports—provided your derivative stays under **DSRL v1.0** with proper attribution and a distinct name/ID/icon.
 
 ---
 

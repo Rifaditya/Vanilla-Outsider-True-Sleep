@@ -1,4 +1,3 @@
-// Copyright (C) 2026 Dasik (Rifaditya) | GNU GPLv3
 package net.vanillaoutsider.truesleep.command;
 
 // Verified against: CommandSourceStack.java (26.2+)
