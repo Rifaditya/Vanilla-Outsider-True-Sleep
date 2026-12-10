@@ -3,7 +3,7 @@
 <div align="center">
 
 <p align="center">
-  <b>Vanilla Outsider: True Sleep</b> is open source software licensed under the <b>GNU General Public License v3.0 (GPLv3)</b>.<br>
+  <b>Vanilla Outsider: True Sleep</b> is licensed under the <b><a href="https://rifaditya.github.io/DSRL/license.html">Dasik Source-on-Request License (DSRL v1.0)</a></b>.<br>
   Authored by <b>Dasik (Rifaditya)</b>. Designed under the <b>Vanilla Outsider (VO)</b> philosophy.
 </p>
 
